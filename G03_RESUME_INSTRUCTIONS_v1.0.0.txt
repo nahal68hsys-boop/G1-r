@@ -1,0 +1,55 @@
+G03 RESUME / START INSTRUCTIONS — v1.0.0
+Project: Universal AI Voice & Writing Assistant — Free Android Edition
+Use together with the already supplied G03_ONLY_EXECUTION_PROMPT_v1.1.0.txt.
+This file resolves the earlier preflight-only block; it does not replace P10/P11 requirements.
+
+1. CURRENT APPROVED INPUTS
+The exact independent approval records are now present at this repository root:
+- G01_INDEPENDENT_APPROVAL_RECORD_v1.1.12.md
+- G02_INDEPENDENT_APPROVAL_RECORD_v1.0.3.md
+
+Use the exact approved candidates inside the root archive:
+Repository: nahal68hsys-boop/G1-r
+Branch containing this start kit: g03-start-approved-inputs
+Source archive: g8 (1).zip (the actual patch-2 outer archive)
+Inside it:
+- Local_Voice_G01_Design_Foundation_v1.1.12.zip
+  SHA-256: d668e4f99cb9aa037a528704023ec41400138f065680af7449bf93b301fa6538
+- Local_Voice_G02_Implementation_and_Feasibility_v1.0.3.zip
+  SHA-256: 7537631a3b23a4e77c7fbdf87fae429dbfe1424e06e0fb9fb7407191b415cfb6
+
+The independent approvals bind to those exact ZIP hashes:
+- G01 approval record SHA-256: 8b429959224857a6300fb3097dccc27ac783c7be6a6dd59fc258b694d7d3b935
+- G02 approval record SHA-256: 0a2a1ab61288676af94ce0cfb3612a4d244d3061159569129c35ffa267fdebec
+- G01 decision: APPROVED — G02 MAY START SUBJECT TO EXACT INPUT PREFLIGHT.
+- G02 decision: APPROVED — G03 MAY START SUBJECT TO EXACT SOURCE PREFLIGHT.
+
+2. EARLIER BLOCKED ATTEMPT
+The old G03_INPUT_VERIFICATION.json embedded in g8 (1).zip is a historical preflight attempt created before the two approval record files were made available to the agent workspace. It correctly recorded BLOCKED at that time, with P10 and P11 NOT_STARTED and no G03 candidate ZIP created.
+The missing approval records are now supplied as exact files at repository root. Do not treat the old BLOCKED record as the current input state. Re-run the required G03 source preflight against these exact current files and proceed only if actual hashes match.
+
+3. SOURCE SELECTION / DO NOT MIX CANDIDATES
+- Use G02 v1.0.3 above as the current approved G02 baseline. Its independent approval explicitly authorizes G03.
+- Do NOT use G02 v1.0.4 or any other unapproved correction candidate as a predecessor.
+- Do NOT fall back to old G01 v1.1.6, G02 v1.0.2, old G03 candidates, g8 (9).zip, or older predecessor bundles as current authority.
+- The v1.0.3 approval record identifies the CI template's platforms;android-36 package reference as a known follow-up; its current workflow runs only JVM tasks. G03 must preserve all P08-owned files, including that CI template. Do not edit it in G03. Consume the approved G02 version-catalog pins exactly as required by the main G03 prompt.
+
+4. EXECUTION
+Proceed with exactly:
+P10 / M03 first, complete its required implementation and checkpoint, then P11 / M04.
+Do not stop merely because the previous preflight lacked approval files; they are now supplied here.
+Do not create a parallel architecture or change the fixed architecture: v3.1.0, 24 prompts, 19 modules, 9 sequential Groups.
+Keep work to G03-owned production paths:
+- feature/shell/src/main/
+- core/security-data/src/main/
+Do not touch P08/P09 or any other Group production ownership.
+Preserve unresolved CR-G03-P11-PROTO-DATASTORE-001. Do not invent Protobuf/Proto DataStore choices or versions; follow the exact P11 requirements and the main prompt's stop rule if those choices become necessary.
+
+5. AVOID UNNECESSARY REPORTING
+Produce the G03 candidate and only the concise handoff/checkpoint, source manifests, and integrity/test details required by the main G03 prompt. Do not add separate long narrative reports or extra evidence packages.
+No Android Studio/SDK/NDK installation, Android application build, emulator, or physical-device testing before G09. Use only existing environment tools.
+
+Required candidate remains:
+Local_Voice_G03_Native_App_Shell_and_Local_Data_v1.0.3.zip
+
+Stop after submitting G03 for independent review. Do not self-approve G03 and do not start G04.
